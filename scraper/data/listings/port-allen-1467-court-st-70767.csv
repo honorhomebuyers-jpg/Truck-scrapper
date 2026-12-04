@@ -1202,3 +1202,4 @@ scraped_at_utc,full_address,vehicle_type,total_available,total_spaces_manual,cap
 2026-12-01T21:31:04Z,"1467 Court St, Port Allen, LA 70767",Truck + Trailer,10,,10,0,0.0,10+,25.00,100.00,250.00,8,4.25
 2026-12-02T17:34:38Z,"1467 Court St, Port Allen, LA 70767",Truck + Trailer,10,,10,0,0.0,10+,25.00,100.00,250.00,9,4.33
 2026-12-03T19:39:41Z,"1467 Court St, Port Allen, LA 70767",Truck + Trailer,10,,10,0,0.0,10+,25.00,100.00,250.00,9,4.33
+2026-12-04T10:20:10Z,"1467 Court St, Port Allen, LA 70767",Truck + Trailer,9,,10,1,10.0,10+,25.00,100.00,250.00,9,4.33
