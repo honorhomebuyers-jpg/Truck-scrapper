@@ -698,3 +698,4 @@ scraped_at_utc,url,metric,previous,current,change,note
 2026-12-08T20:34:37Z,https://truckparkingclub.com/truck-parking/louisiana/port-allen/4747-river-road-70767,total_available,15,14,-1,1 spot(s) newly occupied (booked) since last run
 2026-12-09T21:21:28Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/10455-reiger-rd-70809,price_daily_usd,18.00,16.00,,
 2026-12-09T21:21:28Z,https://truckparkingclub.com/truck-parking/louisiana/denham-springs/8350-florida-boulevard-70726,total_available,5,4,-1,1 spot(s) newly occupied (booked) since last run
+2026-12-10T09:48:23Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/10455-reiger-rd-70809-bobtails,total_available,2,1,-1,1 spot(s) newly occupied (booked) since last run
