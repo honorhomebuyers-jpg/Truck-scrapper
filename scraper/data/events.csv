@@ -771,3 +771,4 @@ scraped_at_utc,url,metric,previous,current,change,note
 2026-12-25T20:38:41Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/7802-howell-blvd-70807,total_available,1,0,-1,1 spot(s) newly occupied (booked) since last run
 2026-12-26T19:28:18Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/7802-howell-blvd-70807,total_available,0,1,1,1 spot(s) freed (booking ended) since last run
 2026-12-26T23:45:44Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/6405-scenic-hwy-70807,total_available,2,1,-1,1 spot(s) newly occupied (booked) since last run
+2026-12-27T13:37:36Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/17912-sotile-dr-70809,total_available,1,2,1,1 spot(s) freed (booking ended) since last run
