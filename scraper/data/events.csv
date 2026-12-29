@@ -779,3 +779,7 @@ scraped_at_utc,url,metric,previous,current,change,note
 2026-12-28T22:42:12Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/7802-howell-blvd-70807,total_available,1,4,3,3 spot(s) freed (booking ended) since last run
 2026-12-28T22:42:12Z,https://truckparkingclub.com/truck-parking/louisiana/port-allen/1467-court-st-70767,total_available,8,7,-1,1 spot(s) newly occupied (booked) since last run
 2026-12-29T04:42:22Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/14015-florida-blvd-70819,total_available,3,4,1,1 spot(s) freed (booking ended) since last run
+2026-12-29T21:19:28Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/2392-e-smiley-ave-70806,total_available,6,5,-1,1 spot(s) newly occupied (booked) since last run
+2026-12-29T21:19:28Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/6405-scenic-hwy-70807,total_available,2,1,-1,1 spot(s) newly occupied (booked) since last run
+2026-12-29T21:19:28Z,https://truckparkingclub.com/truck-parking/louisiana/baton-rouge/7802-howell-blvd-70807,total_available,4,5,1,1 spot(s) freed (booking ended) since last run
+2026-12-29T21:19:28Z,https://truckparkingclub.com/truck-parking/louisiana/port-allen/1467-court-st-70767,total_available,7,8,1,1 spot(s) freed (booking ended) since last run
